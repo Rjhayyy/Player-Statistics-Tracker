@@ -33,7 +33,7 @@ Player Statistics Tracker/
 
 1. Clone this repository:
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/Rjhayyy/Player-Statistics-Tracker
    ```
 2. Navigate to the project folder:
    ```bash
