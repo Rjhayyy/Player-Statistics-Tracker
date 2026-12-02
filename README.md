@@ -35,11 +35,8 @@ Player Statistics Tracker/
    ```bash
    git clone https://github.com/Rjhayyy/Player-Statistics-Tracker
    ```
-2. Navigate to the project folder:
-   ```bash
-   cd "Player Statistics Tracker"
    ```
-3. Run the application:
+2. Run the application:
    ```bash
    python main.py
    ```
