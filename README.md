@@ -35,7 +35,6 @@ Player Statistics Tracker/
    ```bash
    git clone https://github.com/Rjhayyy/Player-Statistics-Tracker
    ```
-   ```
 2. Run the application:
    ```bash
    python main.py
